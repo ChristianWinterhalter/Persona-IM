@@ -77,7 +77,7 @@ class MainActivity : ComponentActivity() {
                   modifier = Modifier.height(100.dp)
                 )
               },
-              onSeasonChange = { season = it},
+              onSeasonChange = { season = it },
               modifier = Modifier.offset(x = 8.dp, y = (-4).dp),
             )
 
